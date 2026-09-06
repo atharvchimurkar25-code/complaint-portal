@@ -1,0 +1,248 @@
+/* ===== GLOBAL ===== */
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  font-family:'Segoe UI',sans-serif;
+  background: linear-gradient(-45deg,#0f2027,#203a43,#2c5364,#1c1c1c);
+  background-size:400% 400%;
+  animation:bgMove 10s infinite linear;
+  overflow-x:hidden;
+}
+
+@keyframes bgMove{
+  0%{background-position:0%}
+  50%{background-position:100%}
+  100%{background-position:0%}
+}
+
+/* ===== NAVBAR ===== */
+.navbar{
+  background: rgba(0,0,0,0.7);
+  backdrop-filter: blur(10px);
+}
+
+/* ===== NAV BUTTONS ===== */
+.glow-btn{
+  padding:6px 14px;
+  border-radius:8px;
+  color:white;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.glow-btn:hover{
+  transform:scale(1.08);
+}
+
+/* COLORS */
+.dashboard{ background:#facc15; color:black; }
+.primary{ background:#22c55e; }
+.info{ background:#0ea5e9; }
+.logout{ background:#ef4444; }
+
+/* ===== AUTH (LOGIN) ===== */
+.auth-wrapper{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+.auth-card{
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(12px);
+  width:380px;
+  padding:30px;
+  border-radius:15px;
+  color:rgb(28, 205, 208);
+  text-align:center;
+}
+
+/* 🔥 LOGO FIX (TRANSPARENT SUPPORT) */
+.auth-logo{
+  width:90px;
+  margin-bottom:5px;
+  background:none !important;
+  object-fit:contain;
+}
+
+.nav-logo{
+  width:40px;
+  height:40px;
+  border-radius:50%;
+  background:none !important;
+  object-fit:contain;
+}
+
+/* OPTIONAL LOGO CONTAINER FIX */
+.logo-box{
+  background:none !important;
+}
+
+/* INPUT */
+.input-group{
+  display:flex;
+  align-items:center;
+  background: rgba(255,255,255,0.1);
+  border-radius:6px;
+  margin-top:10px;
+  padding:10px;
+}
+
+.input-group input{
+  border:none;
+  background:none;
+  width:100%;
+  color:white;
+  outline:none;
+}
+
+.input-group i{
+  margin-right:10px;
+}
+
+/* BUTTON */
+.auth-btn{
+  width:100%;
+  padding:12px;
+  margin-top:20px;
+  border:none;
+  border-radius:6px;
+  background:linear-gradient(45deg,#4facfe,#00f2fe);
+  color:white;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.auth-btn:hover{
+  transform:scale(1.03);
+}
+
+/* ===== DASHBOARD STATS ===== */
+.stat-card{
+  width:100%;
+  padding:20px;
+  border-radius:15px;
+  text-align:center;
+  color:white;
+  transition:0.3s;
+}
+
+.stat-card:hover{
+  transform:translateY(-5px) scale(1.05);
+}
+
+/* COLORS */
+.stat1{ background:linear-gradient(45deg,#3b82f6,#06b6d4); }
+.stat2{ background:linear-gradient(45deg,#f59e0b,#fbbf24); }
+.stat3{ background:linear-gradient(45deg,#6366f1,#8b5cf6); }
+.stat4{ background:linear-gradient(45deg,#10b981,#22c55e); }
+
+/* ===== TABLE ===== */
+.table{
+  background:white;
+  border-radius:10px;
+  overflow:hidden;
+}
+
+.table thead{
+  background:#000;
+  color:#fff;
+}
+
+.table tbody tr{
+  transition:0.2s;
+}
+
+.table tbody tr:hover{
+  background:#f1f5f9;
+}
+
+/* ===== BADGES ===== */
+.badge{
+  padding:6px 10px;
+  border-radius:20px;
+  font-size:12px;
+}
+
+/* ===== BUTTONS ===== */
+.btn{
+  border-radius:10px;
+  font-weight:500;
+  transition:0.3s;
+}
+
+.btn-primary{
+  background:linear-gradient(45deg,#2563eb,#3b82f6);
+  border:none;
+}
+
+.btn-primary:hover{
+  transform:scale(1.05);
+}
+
+.btn-info{
+  background:linear-gradient(45deg,#06b6d4,#22d3ee);
+  border:none;
+}
+
+.btn-info:hover{
+  transform:scale(1.05);
+}
+
+/* ===== CONTAINER ===== */
+.container{
+  max-width:1100px;
+  margin:auto;
+}
+
+.container-fluid{
+  width:100%;
+}
+
+/* ===== CARDS ===== */
+.card{
+  border-radius:15px;
+  box-shadow:0 8px 25px rgba(0,0,0,0.15);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-3px);
+}
+
+/* ===== HEADER BRAND ===== */
+.header-box{
+  text-align:center;
+  background:#eef2f7;
+  padding:25px;
+  border-radius:12px;
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  margin-bottom:10px;
+}
+
+.brand h2{
+  margin:0;
+  font-size:22px;
+  font-weight:bold;
+}
+
+/* ===== MOBILE ===== */
+@media(max-width:768px){
+  .auth-card{
+    width:95%;
+  }
+
+  .auth-logo{
+    width:70px;
+  }
+}
